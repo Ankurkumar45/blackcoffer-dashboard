@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const BASE = import.meta.env.VITE_API_URL || 'http://localhost:3000/api/insights';
+const BASE = import.meta.env.VITE_API_URL || 'https://blackcoffer-dashboard-1-fokw.onrender.com/api/insights';
 
 function qs(params) {
     const q = Object.entries(params).filter(([, v]) => v).map(([k, v]) => `${k}=${encodeURIComponent(v)}`).join('&');
