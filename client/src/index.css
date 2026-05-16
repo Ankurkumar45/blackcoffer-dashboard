@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --bg: #0f1117;
+    --bg2: #161b27;
+    --bg3: #1e2537;
+    --border: rgba(255, 255, 255, 0.08);
+    --text: #e8eaf6;
+    --text2: #8892a4;
+    --text3: #5a6377;
+    --blue: #4f9cf9;
+    --teal: #2dd4a0;
+    --amber: #f59e0b;
+    --coral: #f87171;
+    --purple: #a78bfa;
+    --pink: #f472b6;
+    --radius: 12px;
+    --radius-sm: 8px;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    font-size: 14px;
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+select,
+input {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    background: var(--bg3);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 7px 10px;
+    width: 100%;
+    outline: none;
+    cursor: pointer;
+    transition: border-color 0.15s;
+}
+
+select:hover,
+input:hover {
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+select:focus,
+input:focus {
+    border-color: var(--blue);
+}
+
+button {
+    font-family: 'DM Sans', sans-serif;
+    cursor: pointer;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 7px 16px;
+    font-size: 13px;
+    background: var(--bg3);
+    color: var(--text2);
+    transition: all 0.15s;
+}
+
+button:hover {
+    background: var(--bg3);
+    border-color: rgba(255, 255, 255, 0.2);
+    color: var(--text);
+}
+
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--bg2);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--bg3);
+    border-radius: 3px;
+}
